@@ -1,0 +1,22 @@
+/* Green Save Buttons */
+.submit-row input[name="_save"] {
+    background: #28a745 !important;
+    border-radius: 6px !important;
+    font-weight: bold !important;
+    transition: 0.3s;
+}
+.submit-row input[name="_save"]:hover {
+    box-shadow: 0 0 10px rgba(40, 167, 69, 0.5);
+    transform: translateY(-1px);
+}
+
+/* Red Delete Links */
+.deletelink {
+    background: #dc3545 !important;
+    padding: 6px 12px !important;
+    border-radius: 4px;
+    color: white !important;
+}
+
+/* Hide Landlord field from Joan so she doesn't have to select herself */
+.field-landlord { display: none !important; }
